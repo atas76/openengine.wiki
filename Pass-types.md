@@ -9,3 +9,5 @@ Wide
 Forward
 
 BackHeel
+
+ParallelHigh
