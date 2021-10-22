@@ -11,3 +11,5 @@ Forward
 BackHeel
 
 ParallelHigh
+
+WideHigh
